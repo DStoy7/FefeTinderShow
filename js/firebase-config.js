@@ -25,13 +25,14 @@
 // ============================================================================
 
 export const firebaseConfig = {
-  apiKey: "PASTE_apiKey",
-  authDomain: "PASTE_authDomain",           // e.g. your-project.firebaseapp.com
-  databaseURL: "PASTE_databaseURL",          // e.g. https://your-project-default-rtdb.firebaseio.com
-  projectId: "PASTE_projectId",
-  storageBucket: "PASTE_storageBucket",
-  messagingSenderId: "PASTE_messagingSenderId",
-  appId: "PASTE_appId",
+  apiKey: "AIzaSyDhLvVabhPXs-nJDrEOQlQyRCwb-1gbLlk",
+  authDomain: "fefetequila-14dbc.firebaseapp.com",
+  databaseURL: "https://fefetequila-14dbc-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "fefetequila-14dbc",
+  storageBucket: "fefetequila-14dbc.firebasestorage.app",
+  messagingSenderId: "421111630701",
+  appId: "1:421111630701:web:a8d0aefcf6f93bb7692864",
+  measurementId: "G-MLWK7KYK99",
 };
 
 // The password the streamer types to open the admin panel.
