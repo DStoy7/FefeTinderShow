@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "submissions": {
+      ".read": true,
+      ".write": true,
+      "$id": {
+        ".validate": "newData.hasChildren(['name','links','createdAt'])",
+        "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60" },
+        "bio":  { ".validate": "newData.isString() && newData.val().length <= 300" },
+        "rated": { ".validate": "newData.isBoolean()" },
+        "createdAt": { ".validate": "newData.isNumber()" },
+        "links": {
+          ".validate": "newData.hasChildren()",
+          "$i": { ".validate": "newData.isString() && newData.val().length <= 300" }
+        },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

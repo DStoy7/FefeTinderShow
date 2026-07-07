@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit your profile</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <h1>Get rated on stream ⭐</h1>
+      <p class="sub">Drop your profile below. If you get picked, she'll rate it live!</p>
+
+      <form id="profile-form" autocomplete="off">
+        <label class="field">
+          <span>Display name / username <b>*</b></span>
+          <input type="text" name="name" maxlength="60" required placeholder="e.g. @yourhandle" />
+        </label>
+
+        <div class="field">
+          <span>Your links <b>*</b></span>
+          <div id="links">
+            <div class="link-row">
+              <input type="url" class="link-input" required placeholder="https://tiktok.com/@you" />
+            </div>
+          </div>
+          <button type="button" id="add-link" class="ghost-btn">+ Add another link</button>
+        </div>
+
+        <label class="field">
+          <span>Short bio / message</span>
+          <textarea name="bio" maxlength="300" rows="3" placeholder="One line about you (optional)"></textarea>
+          <small class="counter"><span id="bio-count">0</span>/300</small>
+        </label>
+
+        <button type="submit" id="submit-btn" class="primary-btn">Submit my profile</button>
+        <p id="status" class="status" role="status"></p>
+      </form>
+    </div>
+    <footer class="foot">Submissions go straight to the streamer's live panel.</footer>
+  </main>
+
+  <script type="module" src="js/form.js"></script>
+</body>
+</html>

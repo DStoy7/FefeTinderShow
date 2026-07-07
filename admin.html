@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Panel — Profile Rater</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="admin">
+  <!-- Password gate -->
+  <div id="gate" class="gate">
+    <form id="gate-form" class="card gate-card">
+      <h1>Streamer panel</h1>
+      <p class="sub">Enter the panel password.</p>
+      <input type="password" id="gate-input" placeholder="Password" autocomplete="off" />
+      <button type="submit" class="primary-btn">Open panel</button>
+      <p id="gate-error" class="status err"></p>
+    </form>
+  </div>
+
+  <!-- Panel -->
+  <main id="panel" class="panel hidden">
+    <header class="panel-head">
+      <div class="panel-title">
+        <h1>Submissions</h1>
+        <span class="live-badge"><span class="live-dot"></span>LIVE</span>
+      </div>
+      <div class="panel-tools">
+        <label class="chk"><input type="checkbox" id="hide-rated" /> Hide rated</label>
+        <span class="pill" id="count">0</span>
+        <button id="clear-rated" class="danger-btn">Clear rated</button>
+      </div>
+    </header>
+    <div id="empty" class="empty">Waiting for submissions… they appear here instantly.</div>
+    <div id="list" class="list"></div>
+  </main>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
